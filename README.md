@@ -48,6 +48,5 @@ This project helped me learn and practice:
 * Particle Systems
 * Basic 2D game development
 
----
-
-**Made with Unity & C# 🎮**
+Author
+Hannure Khajamainoddin Rafiq
